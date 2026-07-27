@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Florence Nightingale Data Visualization</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- D3 -->
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+
+    <!-- PapaParse -->
+    <script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
+
+</head>
+
+<body>
+
+<header>
+
+    <h1>Florence Nightingale</h1>
+
+    <p>
+        Monthly Causes of Death During the Crimean War
+    </p>
+
+</header>
+
+
+<div class="container">
+
+    <aside class="sidebar">
+
+        <div class="card">
+
+            <h2>Chart</h2>
+
+            <label>
+
+                Data
+
+                <select id="displayMode">
+
+                    <option value="count">
+                        Number of Deaths
+                    </option>
+
+                    <option value="rate">
+                        Annual Death Rate
+                    </option>
+
+                </select>
+
+            </label>
+
+        <div class="card">
+
+            <h2>Month Information</h2>
+
+            <h2 id="monthTitle">
+                Apr<br>1854
+            </h2>
+
+            <div class="unit-box">
+
+                <div class="unit-title">
+                    Unit
+                </div>
+
+                <div id="unitValue" class="unit-value">
+                    Persons
+                </div>
+
+            </div>
+
+            <table>
+
+                <tr>
+
+                    <td>Disease</td>
+
+                    <td id="diseaseValue">0</td>
+
+                </tr>
+
+                <tr>
+
+                    <td>Wounds</td>
+
+                    <td id="woundsValue">0</td>
+
+                </tr>
+
+                <tr>
+
+                    <td>Other</td>
+
+                    <td id="otherValue">0</td>
+
+                </tr>
+
+                <tr id="armyRow">
+
+                    <td>Army Size</td>
+
+                    <td id="armyValue">0</td>
+
+                </tr>
+
+            </table>
+
+        </div>
+
+    </aside>
+
+    <main class="content">
+
+        <div class="card chart-card">
+
+            <div id="chart"></div>
+
+        </div>
+
+    </main>
+
+</div>
+
+
+<div id="tooltip"></div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

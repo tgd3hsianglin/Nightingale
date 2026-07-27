@@ -1,0 +1,432 @@
+/* ===============================
+   Global
+================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+
+    font-family:
+        "Segoe UI",
+        "Noto Sans TC",
+        sans-serif;
+
+    background: #F5F7FB;
+
+    color: #243447;
+
+}
+
+/* ===============================
+   Header
+================================== */
+
+header {
+
+    padding: 35px 60px 20px;
+
+}
+
+header h1 {
+
+    font-size: 3rem;
+
+    color: #223A5E;
+
+    margin-bottom: 8px;
+
+}
+
+header p {
+
+    color: #6B7280;
+
+    font-size: 1.1rem;
+
+}
+
+/* ===============================
+   Layout
+================================== */
+
+.container {
+
+    display: grid;
+
+    grid-template-columns: 320px 1fr;
+
+    gap: 25px;
+
+    padding: 0 40px 40px;
+
+}
+
+/* ===============================
+   Sidebar
+================================== */
+
+.sidebar {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 25px;
+
+}
+
+/* ===============================
+   Card
+================================== */
+
+.card {
+
+    background: white;
+
+    border-radius: 18px;
+
+    padding: 25px;
+
+    box-shadow:
+
+        0 6px 18px rgba(0,0,0,.06);
+
+}
+
+/* ===============================
+   Card Title
+================================== */
+
+.card h2 {
+
+    margin-bottom: 25px;
+
+    color: #243447;
+
+    font-size: 1.4rem;
+
+}
+
+/* ===============================
+   Select
+================================== */
+
+label {
+
+    display: block;
+
+    margin-bottom: 22px;
+
+    font-weight: 600;
+
+}
+
+select {
+
+    width: 100%;
+
+    margin-top: 8px;
+
+    padding: 12px;
+
+    border-radius: 10px;
+
+    border: 1px solid #D7DCE5;
+
+    font-size: 15px;
+
+    background: white;
+
+    cursor: pointer;
+
+}
+
+select:focus {
+
+    outline: none;
+
+    border-color: #3B82F6;
+
+}
+
+/* ===============================
+   Button
+================================== */
+
+button {
+
+    width: 100%;
+
+    margin-top: 10px;
+
+    padding: 14px;
+
+    background: #2F6BFF;
+
+    color: white;
+
+    border: none;
+
+    border-radius: 12px;
+
+    font-size: 16px;
+
+    cursor: pointer;
+
+    transition: .25s;
+
+}
+
+button:hover {
+
+    background: #1F5BEB;
+
+}
+
+/* ===============================
+   Month Info
+================================== */
+
+#monthTitle {
+
+    font-size: 2rem;
+
+    color: #2F6BFF;
+
+    margin-bottom: 25px;
+
+}
+
+table {
+
+    width: 100%;
+
+    border-collapse: collapse;
+
+}
+
+table tr {
+
+    border-bottom: 1px solid #ECECEC;
+
+}
+
+table td {
+
+    padding: 14px 0;
+
+    font-size: 16px;
+
+}
+
+table td:last-child {
+
+    text-align: right;
+
+    font-weight: bold;
+
+}
+
+/* ===============================
+   Chart Area
+================================== */
+
+.content {
+
+    display: flex;
+
+}
+
+.chart-card {
+
+    width: 100%;
+
+}
+
+.chart-card h2 {
+
+    margin-bottom: 15px;
+
+}
+
+#chart {
+
+    width: 100%;
+
+    height: 700px;
+
+}
+
+/* ===============================
+   Tooltip
+================================== */
+
+#tooltip {
+
+    position: absolute;
+
+    opacity: 0;
+
+    background: white;
+
+    border-radius: 12px;
+
+    box-shadow:
+
+        0 8px 25px rgba(0,0,0,.15);
+
+    padding: 15px;
+
+    pointer-events: none;
+
+    font-size: 14px;
+
+    line-height: 1.7;
+
+    transition: .15s;
+
+}
+
+/* ===============================
+   Axis
+================================== */
+
+.domain {
+
+    stroke: #777;
+
+}
+
+.tick line {
+
+    stroke: #DDD;
+
+}
+
+.tick text {
+
+    fill: #555;
+
+}
+
+/* ===============================
+   Legend
+================================== */
+
+.legend {
+
+    font-size: 15px;
+
+}
+
+.legend rect {
+
+    stroke: #888;
+
+}
+
+/* ===============================
+   SVG
+================================== */
+
+svg {
+
+    width: 100%;
+
+    height: 100%;
+
+}
+
+/* ===============================
+   Footer
+================================== */
+
+.footer {
+
+    text-align: center;
+
+    color: #7A7A7A;
+
+    font-size: 13px;
+
+    margin-top: 20px;
+
+}
+
+/* ===============================
+   Responsive
+================================== */
+
+@media (max-width:1200px){
+
+    .container{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+
+@media (max-width:768px){
+
+    header{
+
+        padding:25px;
+
+    }
+
+    header h1{
+
+        font-size:2.2rem;
+
+    }
+
+    .container{
+
+        padding:20px;
+
+    }
+
+}
+
+/* =========================
+   Unit
+========================= */
+
+.unit-box{
+
+    margin:16px 0 18px;
+
+    padding-bottom:12px;
+
+    border-bottom:1px solid #e6e6e6;
+
+}
+
+.unit-title{
+
+    font-size:12px;
+
+    color:#8a8a8a;
+
+    text-transform:uppercase;
+
+    letter-spacing:1px;
+
+    margin-bottom:4px;
+
+}
+
+.unit-value{
+
+    font-size:15px;
+
+    font-weight:600;
+
+    color:#1f2d3d;
+
+}
